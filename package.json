@@ -1,6 +1,8 @@
+
 {
   "name": "ai-sudoku-vision",
   "version": "1.0.0",
+  "type": "module",
   "description": "AI Sudoku Vision & Tutor con Google Gemini API",
   "main": "server.js",
   "scripts": {
